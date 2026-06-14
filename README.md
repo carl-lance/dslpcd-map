@@ -1,2 +1,1 @@
-# dslpcd-map
-汉化包
+# Dysplaced互动地图汉化包
